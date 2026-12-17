@@ -1,25 +1,24 @@
-# Chronicles of the Ossuary — download
+# Chronicles of the Ossuary
 
-A turn-based pixel roguelike for Windows. The party is split beneath the city, and one character's choices can change another character's route.
+Пошаговая игра для Windows. Выбираешь героя, спускаешься в подземелье и стараешься дойти до Вераса на 15-м этаже.
 
-## Beta 2 · Windows x64
+**[Скачать «Бету 2» для Windows x64](https://github.com/eantonyk775-cmyk/ossuary-download/releases/download/beta-2/Ossuary-Beta-2.exe?build=c5534d5f)** · [Страница релиза](https://github.com/eantonyk775-cmyk/ossuary-download/releases/tag/beta-2)
 
-1. Download **[Ossuary-Beta-2.exe](https://github.com/eantonyk775-cmyk/ossuary-download/releases/download/beta-2/Ossuary-Beta-2.exe)** from the [Beta 2 release](https://github.com/eantonyk775-cmyk/ossuary-download/releases/tag/beta-2).
-2. Run the EXE. No installer or separate Python installation is needed.
+Скачай EXE и запусти его. Устанавливать Python не нужно. Файл без цифровой подписи, поэтому Windows может показать предупреждение. Контрольная сумма есть на странице релиза.
 
-This beta is not code-signed, so Windows may show a SmartScreen warning. Use the link above and compare the file's SHA-256 with the checksum in the release notes if in doubt.
+## Что изменилось
 
-The [older beta](https://github.com/eantonyk775-cmyk/ossuary-download/releases/tag/v0.9-beta) is still available.
+- В кампании можно выбрать Дирка, Фрею, Прокора, Гуржу или Мага. У каждого свой пролог, умение и рекорд.
+- Лучники целятся по прямой и по диагонали. Перед выстрелом видна траектория, после выстрела есть ход на перезарядку. Перед забегом можно потренироваться.
+- В меню снова доступны «Ворота» и «Затопленный архив». Записка из «Ворот» открывает короткий путь в Архиве.
+- Верас на 15-м этаже отмечает опасные клетки. После поражения идёт сцена побега из города, затем появляется крест. У Дирка 200 HP на старте.
 
-## Controls
+## Управление
 
-- **Enter** or the **Campaign** button: start a campaign run.
-- **P** or **The Gate**: play Dirk and Freya's chapter and continue into the Flooded Archive.
-- **Arrows / WASD**: move or bump to attack. **Space** waits in the campaign and fires Freya's bow in her chapter.
-- **Esc**: pause or return to the menu. **F11**: fullscreen. **M**: sound. **L**: switch between Russian and English.
+- Enter в меню: выбрать героя и начать кампанию.
+- P: открыть «Ворота». F3: посмотреть плохую концовку без забега.
+- Стрелки или WASD: ходить. Esc: пауза или назад. L: язык. M: звук. F11: полный экран.
 
-## Credits and feedback
+Автор игры: Егор (@eantonyk775-cmyk). ИИ помог с частью кода, графики, звуков и тестов.
 
-Game and original beta by **Egor** ([@eantonyk775-cmyk](https://github.com/eantonyk775-cmyk)). Beta 2 used AI assistance, including GPT-6.3 Astra, for parts of the code, new assets and testing.
-
-This is a test build. If you get stuck or find a crash, note the floor or scene and the last action you took.
+Если игра зависла или вылетела, напиши, на каком этаже и после какого действия. [Старая бета](https://github.com/eantonyk775-cmyk/ossuary-download/releases/tag/v0.9-beta) осталась доступна.
